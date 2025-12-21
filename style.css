@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    margin: auto;
+   margin-top: 80px;
+   width: 400px;
+   height: 480px;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.register-form-text h2{
+    color: skyblue;
+    text-align: center;
+    margin-top: 20px;
+   
+}
+input{
+    height: 40px;
+    width: 300px;
+    padding: 20px;
+    margin-left: 50px;
+    margin-top: 30px;
+   background-color: rgb(234, 234, 234);
+   border: none;
+   outline: none;
+   border-radius: 3px;
+   
+}
+select{
+    margin-left: 50px;
+    height: 40px;
+    width: 300px;
+    margin-top: 20px;
+      background-color: rgb(234, 234, 234);
+   border: none;
+   outline: none;
+
+}
+button{
+      margin-left: 160px;
+    height: 40px;
+    width: 100px;
+    margin-top: 20px;
+    color: white;
+    background-color: skyblue;
+    outline: none;
+    border: none;
+    border-radius: 6px;
+    transition: .2s;
+}
+button:hover{
+    background-color: rgb(9, 99, 135);
+}
+p{
+    margin-left: 90px;
+    margin-top: 20px;
+}
+p a{
+    color: rgb(9, 99, 135);
+}
